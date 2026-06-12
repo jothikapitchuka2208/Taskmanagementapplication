@@ -20,6 +20,7 @@ const Loginpage = () => {
 
   if (username === 'sara@example.com' && password === 'user123') {
     setErrorMsg('');
+    localStorage.setItem('token', 'user_logged_in');
     navigate('/dashboard');
     return;
   }
